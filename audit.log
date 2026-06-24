@@ -16,3 +16,128 @@ INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 02:49:11] "POST /auth/login HTTP/1.1" 2
 INFO:root:User doctor_house logged in successfully.
 INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 02:49:44] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
 INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 02:49:44] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:21:09] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:21:15] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:22:01] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 400 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.27.100.22:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 777-838-480
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:25:05] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:25:08] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:25:13] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:25:16] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:26:04] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:26:11] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:26:16] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:27:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:33:51] "POST /api/ai/analyze-clinical-notes HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:37:07] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:37:07] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User doctor_house logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:37:12] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:37:12] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:37:20] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:37:20] "GET /auth/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:37:57] "POST /auth/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:38:31] "POST /auth/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:39:31] "POST /auth/login HTTP/1.1" 200 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.27.100.22:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 777-838-480
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:48:41] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:49:09] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:49:09] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:50:14] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:51:10] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:54:26] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:54:30] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:54:30] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:58:35] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 403 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:58:39] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 403 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 21:58:43] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 403 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:01:45] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:01:45] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:02:03] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:02:03] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:04:04] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:04:25] "GET /auth/login HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:04:39] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:04:44] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:04:44] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:05:02] "[33mGET /patient/dashboard HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:05:42] "[33mGET /home HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:05:57] "[33mGET /portal HTTP/1.1[0m" 404 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.27.100.22:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 777-838-480
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:16:03] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:16:07] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:16:07] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:17:31] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 403 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.27.100.22:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 777-838-480
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:31] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:36] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 403 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:44] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:44] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:47] "[35m[1mPOST /auth/login HTTP/1.1[0m" 500 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:47] "GET /auth/login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:47] "GET /auth/login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:48] "GET /auth/login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 22:54:48] "[36mGET /auth/login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.27.100.22:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 777-838-480
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:01:59] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:01:59] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:02:04] "[32mGET /auth/logout HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:02:04] "GET /auth/login HTTP/1.1" 200 -
+INFO:root:User admin logged in successfully.
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:02:07] "[32mPOST /auth/login HTTP/1.1[0m" 302 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:02:07] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:02:42] "[33mGET /auth/dashboard HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:02:56] "[33mGET /auth/dashboard HTTP/1.1[0m" 404 -
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.27.100.22:5000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 777-838-480
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:14:49] "[33mGET /clincal/dashboard HTTP/1.1[0m" 404 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:15:22] "GET /clinical/dashboard HTTP/1.1" 200 -
+INFO:werkzeug:127.0.0.1 - - [24/Jun/2026 23:24:41] "[31m[1mPOST /api/ai/analyze-clinical-notes HTTP/1.1[0m" 403 -

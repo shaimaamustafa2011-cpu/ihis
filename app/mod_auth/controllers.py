@@ -15,7 +15,10 @@ def login():
         if user and user.check_password(password):
             login_user(user)
             logging.info(f"User {username} logged in successfully.")
-            return redirect(url_for('clinical.dashboard'))
+            if user.role == 'Admin':
+               return redirect(url_for('clinical.dashboard'))
+            else:
+               return redirect(url_for('clinical.dashboard'))
         
         flash('Invalid username or password', 'danger')
     return render_template('login.html')
